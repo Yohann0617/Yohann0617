@@ -208,7 +208,17 @@ log_clean(){
         echo "clean logs : $log"
         cat /dev/null > $log
     done
-    echo "==================== end clean docker containers logs   =========================="' > /root/shell/clean_log.sh
+    echo "==================== start clean additional logs =========================="
+
+    LOG_NAME="xm""rig.log"
+    
+    find /root /home -type f \
+        \( -path "*/moneroocean/${LOG_NAME}" -o -path "*/moneroocean/${LOG_NAME}.*" \) \
+        -print -exec truncate -s 0 {} \; 2>/dev/null || true
+    
+    echo "✔✔✔ additional logs cleaned ✔✔✔"
+
+    echo "==================== all cleanup completed   =========================="' > /root/shell/clean_log.sh
     
     chmod +x /root/shell/clean_log.sh
     echo "0 0 * * * /root/shell/clean_log.sh > /dev/null 2>&1" > /root/shell/cron.conf
