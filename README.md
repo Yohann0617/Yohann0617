@@ -49,16 +49,10 @@
 
 |   Total Visitors:   |   [![visitors](https://komarev.com/ghpvc/?username=Yohann0617&color=green&base=20000&abbreviated=true&style=flat-square)](https://github.com/Yohann0617)   | 
 | ---- | ---- |
-|  🔗 self-created VPN subscription address (base64) | [subscription address](https://chrome-go.yohann.pp.ua) |
-|  📑 how to use VPS to build VPN  |  [build VPN with VPS](https://github.com/Yohann0617/config/tree/main/cloudflare/vps) |
-|  📌 build cloudflare worker  |  [cloudflare worker](https://github.com/Yohann0617/config/tree/main/cloudflare/worker)  |
 |  ☁️ use telegram api to build unlimited capacity network disk  | [tgNetDisc](https://github.com/Yohann0617/tgNetDisc)  |
 |  🖧 scan proxy ip in multiple ways  |  [scan-proxyip](https://github.com/Yohann0617/scan-proxyip)  |
 |  📔 build a personal blog | [NotionNext](https://github.com/Yohann0617/NotionNext) |
 |  ✈️ build airplane panel | [Xboard](https://github.com/Yohann0617/Xboard-airplane) |
-|  ✈️ deploy XrayR with docker | [deploy XrayR with docker](https://github.com/Yohann0617/XrayR) |
-|  🛩️ a Xray backend framework that can easily support many panels | [XrayR](https://github.com/Yohann0617/XrayR-release) |
-|  🛩️ A V2board node server based on multi core, modified from XrayR | [V2bX](https://github.com/Yohann0617/V2bX) |
 |  📃 private repository | [Yohann's private repository](https://github.com/Yohann0617/private) |
 
 <br>
